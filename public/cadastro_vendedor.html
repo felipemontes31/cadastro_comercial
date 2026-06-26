@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Vendedor</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <main class="container">
+        <form class="formulario" action="/cadastro_vendedor" method="POST">
+            <h1>Cadastro de Vendedor</h1>
+
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" required>
+
+            <label for="cpf">CPF</label>
+            <input type="number" id="cpf" name="cpf" required>
+
+           <label for="email">E-mail</label>
+           <input type="text" id="email" name="email" required>
+
+           <label for="telefone">Telefone</label>
+           <input type="text" id="telefone" name="telefone" required>
+
+           <label for="matricula">Endereco</label>
+           <input type="text" id="endreco" name="endereco" required>
+
+           <label for="setor">Setor</label>
+           <input type="text" id="setor" name="setor" required>
+
+           <label for="comissao">Comissão</label>
+           <input type="number" id="comissao" name="comissao" required>
+
+            <button type="submit">Salvar</button>
+        </form>
+    </main>
+
+
+<script>
+    const parametros = new URLSearchParams(window.location.search);
+
+    if (parametros.get("sucesso") === "true") {
+        alert("Vendedor cadastrado com sucesso!");
+    }
+</script>
+</body>
+</html>
